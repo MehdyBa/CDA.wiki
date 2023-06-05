@@ -1,4 +1,4 @@
-Hardware Tactical est site de référencement de produits tactiques. Il permet à son utilisateur de trouver des référence de produits par catégories ( vêtements, accesoires, bagages )
-et de filtrer sa recherche ( marque, modele, taille, etc... ). L'utilisateur pourra ainsi une fois son produit trouvé, avoir tout une description du produit et avoir la possibilité de le garder en dans ses favoris. Sur le site on y retrouvera un bouton
+Hardware Tactical est site de référencement d'articles tactiques. Il permet à son utilisateur de trouver des référence de produits par catégories ( vêtements, accessoires, bagages )
+et de filtrer sa recherche ( marque, modèle, taille, etc... ). L'utilisateur pourra ainsi une fois son produit trouvé, avoir tout une description du produit et avoir la possibilité de le garder en dans ses favoris. Sur le site on y retrouvera un bouton
 de connexion. L'inscription sur le site permettra d'enregistrer des nouveaux produits si l'utilisateur ne les trouve pas et pourras donc acceder à un formulaire et alimenter une base de données. les inscrits pourrons ainsi bénéficier d'un blogue 
 pour partager par exemple, leurs expérience, leurs avis.
